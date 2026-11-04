@@ -490,3 +490,7 @@ Or set permanently in preferences:
 [ui]
 editing_mode = "vim"
 ```
+
+## License
+
+Steer is licensed under the [MIT License](LICENSE).
